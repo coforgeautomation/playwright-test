@@ -1,0 +1,974 @@
+{
+  "journeys": [
+    {
+      "name": "Flight Booking",
+      "pages": [
+        "Search",
+        "Flight Results",
+        "Fare Selection",
+        "Guest Details",
+        "Seats",
+        "Bags",
+        "Extras",
+        "Payment"
+      ]
+    },
+    {
+      "name": "Manage Booking",
+      "pages": [
+        "Manage Booking"
+      ]
+    },
+    {
+      "name": "Check-In",
+      "pages": [
+        "Check-In"
+      ]
+    },
+    {
+      "name": "Flight Status",
+      "pages": [
+        "Flight Status"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pageName": "Search",
+      "screenshot": "screenshots/01-search.png",
+      "captureOn": "HomepageFlows.openHomepage",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "open",
+            "stepName": "Open the Etihad homepage"
+          },
+          {
+            "method": "selectTripType",
+            "stepName": "Select {tripType} as the trip type"
+          },
+          {
+            "method": "selectOrigin",
+            "stepName": "Select {originAirport} as the origin airport"
+          },
+          {
+            "method": "selectDestination",
+            "stepName": "Select {destinationAirport} as the destination airport"
+          },
+          {
+            "method": "selectAirport",
+            "stepName": "Find and select the airport suggestion matching {airportName}"
+          },
+          {
+            "method": "searchAirportSuggestions",
+            "stepName": "Find airport suggestions matching {airportQuery}"
+          },
+          {
+            "method": "prepareAirportInput",
+            "stepName": "Open the {airportField} airport search field"
+          },
+          {
+            "method": "getOriginSuggestions",
+            "stepName": "Show origin airport options matching {airportQuery}"
+          },
+          {
+            "method": "getDestinationSuggestions",
+            "stepName": "Show destination airport options matching {airportQuery}"
+          },
+          {
+            "method": "getPopularDestinations",
+            "stepName": "Show popular {airportField} destinations"
+          },
+          {
+            "method": "isAirportControlVisible",
+            "stepName": "Check that the {airportField} airport field is visible"
+          },
+          {
+            "method": "selectMultiCitySegments",
+            "stepName": "Select {originAirport} to {destinationAirport} on {departureDate} for each flight segment"
+          },
+          {
+            "method": "openPassengerAndCabinPanel",
+            "stepName": "Open passenger-count and cabin options"
+          },
+          {
+            "method": "setPassengerCount",
+            "stepName": "Set the {passengerCategory} passenger count to {count}"
+          },
+          {
+            "method": "setPassengerCounts",
+            "stepName": "Set {adultCount} adults, {childCount} children, {infantCount} infants, {infantWithSeatCount} infants with seats, and {youngAdultCount} young adults"
+          },
+          {
+            "method": "getPassengerCounts",
+            "stepName": "Read the selected count for each passenger category"
+          },
+          {
+            "method": "getYoungAdultCount",
+            "stepName": "Read the selected Young Adult passenger count"
+          },
+          {
+            "method": "selectCabin",
+            "stepName": "Select and confirm {cabinClass} as the cabin class"
+          },
+          {
+            "method": "getSelectedCabin",
+            "stepName": "Check which cabin class is selected"
+          },
+          {
+            "method": "getGuestCabinSummary",
+            "stepName": "Read the selected passenger and cabin summary"
+          },
+          {
+            "method": "assertGuestCabinSummary",
+            "stepName": "Verify the summary shows {totalPassengers} guests in {cabinClass} cabin"
+          },
+          {
+            "method": "applyPassengerAndCabinSelection",
+            "stepName": "Apply the selected passenger counts and cabin class"
+          },
+          {
+            "method": "selectTravelDates",
+            "stepName": "Select {departureDate} as the departure date and {returnDate} as the return date when applicable"
+          },
+          {
+            "method": "searchFlights",
+            "stepName": "Search for flights using the selected trip details"
+          },
+          {
+            "method": "isTripTypeSelected",
+            "stepName": "Verify that {tripType} is the selected trip type"
+          },
+          {
+            "method": "navigateToBook",
+            "stepName": "Open the flight booking section"
+          },
+          {
+            "method": "navigateHome",
+            "stepName": "Return to the Etihad homepage"
+          },
+          {
+            "method": "navigateToManageBooking",
+            "stepName": "Open the Manage Booking page"
+          },
+          {
+            "method": "navigateToCheckIn",
+            "stepName": "Open the Check-In page"
+          },
+          {
+            "method": "navigateToFlightStatus",
+            "stepName": "Open the Flight Status page"
+          },
+          {
+            "method": "moveCarousel",
+            "stepName": "Move the {sectionHeading} destinations carousel {direction}"
+          },
+          {
+            "method": "dismissCookieDialogIfVisible",
+            "stepName": "Dismiss the cookie consent dialog if it appears"
+          },
+          {
+            "method": "verifyNavigationPage",
+            "stepName": "Verify that the {pageName} page is displayed"
+          },
+          {
+            "method": "openTravelCalendar",
+            "stepName": "Open the travel date calendar"
+          },
+          {
+            "method": "expectTravelCalendarOpen",
+            "stepName": "Verify the travel date calendar is open"
+          },
+          {
+            "method": "selectCalendarDate",
+            "stepName": "Select {travelDate} from the travel date calendar"
+          },
+          {
+            "method": "resolveTravelDate",
+            "stepName": "Resolve {travelDate} or its day offset to a calendar date"
+          },
+          {
+            "method": "enterTripReference",
+            "stepName": "Enter {bookingReference} in the Trip reference or ticket number textbox"
+          },
+          {
+            "method": "enterManageLastName",
+            "stepName": "Enter {lastName} in the Last name textbox"
+          },
+          {
+            "method": "searchManageBooking",
+            "stepName": "Click the Search button on Manage booking"
+          },
+          {
+            "method": "openTripExtras",
+            "stepName": "Open the Extras section of the trip"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": [
+          {
+            "method": "openHomepage",
+            "stepName": "Open the Etihad homepage"
+          },
+          {
+            "method": "openApplication",
+            "stepName": "Open the Etihad booking application"
+          },
+          {
+            "method": "chooseTripType",
+            "stepName": "Choose and confirm {tripType} as the trip type"
+          },
+          {
+            "method": "searchForFlights",
+            "stepName": "Search for flights using the selected trip type, route, passenger counts, cabin, and travel dates"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Search for {tripType} flights from {originAirport} to {destinationAirport}"
+      }
+    },
+    {
+      "pageName": "Flight Results",
+      "screenshot": "screenshots/02-flight-results.png",
+      "captureOn": "FlightSearchPageMethods.waitForSearchOutcome",
+      "pageObject": {
+        "className": "FlightSearchPageLocators",
+        "file": "src/pages/flight-search/flight-searchpageLocators.ts"
+      },
+      "methods": {
+        "className": "FlightSearchPageMethods",
+        "file": "src/pages/flight-search/flight-searchpagemethods.ts",
+        "steps": [
+          {
+            "method": "waitForSearchOutcome",
+            "stepName": "Wait for flight search to complete with results or an availability status"
+          },
+          {
+            "method": "getFlightResultSummaries",
+            "stepName": "Read the available flight options and their details"
+          },
+          {
+            "method": "getNextDayDepartureFlightSummaries",
+            "stepName": "Read next-day departure options and times"
+          },
+          {
+            "method": "getFlightCardCount",
+            "stepName": "Count the available flight options"
+          },
+          {
+            "method": "getFlightSummary",
+            "stepName": "Read the details for flight {flightNumber}"
+          },
+          {
+            "method": "openFlightDetails",
+            "stepName": "Open details for flight {flightNumber}"
+          },
+          {
+            "method": "openNextDayDepartureFlightDetails",
+            "stepName": "Open next-day details for flight {flightNumber}"
+          },
+          {
+            "method": "closeFlightDetails",
+            "stepName": "Close the flight details dialog"
+          },
+          {
+            "method": "showMoreFlights",
+            "stepName": "Show additional flight options"
+          },
+          {
+            "method": "openFilters",
+            "stepName": "Open flight filters and sorting options"
+          },
+          {
+            "method": "chooseCurrency",
+            "stepName": "Open the flight price currency selector"
+          },
+          {
+            "method": "modifySearch",
+            "stepName": "Open the flight search form to change the itinerary"
+          },
+          {
+            "method": "selectDepartureDay",
+            "stepName": "Select flights departing on {departureDate}"
+          },
+          {
+            "method": "scrollToNextDayDepartures",
+            "stepName": "Show the next-day departure options"
+          },
+          {
+            "method": "selectNextDayBusinessFlights",
+            "stepName": "Select the next-day Business-cabin flights"
+          },
+          {
+            "method": "verifyNextDayDepartureFlightTime",
+            "stepName": "Verify next-day departures are between 00:00 and 03:00"
+          },
+          {
+            "method": "verifyFlightSearchResult",
+            "stepName": "Verify that flight search results are available"
+          },
+          {
+            "method": "verifyNextDayDepartureSectionVisible",
+            "stepName": "Verify that next-day departure options are displayed"
+          }
+        ]
+      },
+      "flows": {
+        "className": "FlightSearchPageFlows",
+        "file": "src/pages/flight-search/flight-searchpageflows.ts",
+        "steps": [
+          {
+            "method": "waitForSearchOutcome",
+            "stepName": "Wait for flight search results or an availability status"
+          },
+          {
+            "method": "getFlightResultSummaries",
+            "stepName": "Read the available flight options and their details"
+          },
+          {
+            "method": "getNextDayDepartureFlightSummaries",
+            "stepName": "Read next-day departure options and times"
+          },
+          {
+            "method": "selectFlightAndFare",
+            "stepName": "Select flight {flightNumber} with the {fareFamily} fare"
+          },
+          {
+            "method": "reviewFareOptions",
+            "stepName": "Review available fare options for flight {flightNumber}"
+          },
+          {
+            "method": "reviewNextDayDepartureFareOptions",
+            "stepName": "Review next-day fare options for flight {flightNumber}"
+          },
+          {
+            "method": "selectFirstAvailableFlightAndFare",
+            "stepName": "Select the first available {} flight with the {fareFamily} fare"
+          },
+          {
+            "method": "verifyNextDayDeparture",
+            "stepName": "Verify and select next-day Business flights within the supported departure window"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Select a {fareFamily} fare for each requested flight"
+      }
+    },
+    {
+      "pageName": "Fare Selection",
+      "screenshot": "screenshots/03-fare-selection.png",
+      "captureOn": "FlightSearchPageMethods.openFareFamilies",
+      "pageObject": {
+        "className": "FlightSearchPageLocators",
+        "file": "src/pages/flight-search/flight-searchpageLocators.ts"
+      },
+      "methods": {
+        "className": "FlightSearchPageMethods",
+        "file": "src/pages/flight-search/flight-searchpagemethods.ts",
+        "steps": [
+          {
+            "method": "openFareFamilies",
+            "stepName": "Open fare options for flight {flightNumber}"
+          },
+          {
+            "method": "openNextDayDepartureFareFamilies",
+            "stepName": "Open next-day fare options for flight {flightNumber}"
+          },
+          {
+            "method": "selectFareFamily",
+            "stepName": "Select the {fareFamily} fare"
+          },
+          {
+            "method": "chooseFareForFlight",
+            "stepName": "Choose the {fareFamily} fare for flight {flightNumber}"
+          },
+          {
+            "method": "chooseFareForFirstAvailableFlight",
+            "stepName": "Choose the {fareFamily} fare for the first available flight"
+          },
+          {
+            "method": "getFareFamilyNames",
+            "stepName": "List the available fare family names"
+          },
+          {
+            "method": "getFareSummary",
+            "stepName": "Read the details of the {fareFamily} fare"
+          }
+        ]
+      },
+      "flows": {
+        "className": "FlightSearchPageFlows",
+        "file": "src/pages/flight-search/flight-searchpageflows.ts",
+        "steps": [
+          {
+            "method": "selectFlightAndFare",
+            "stepName": "Select flight {flightNumber} with the {fareFamily} fare"
+          },
+          {
+            "method": "selectFirstAvailableFlightAndFare",
+            "stepName": "Select the first available {cabin} flight with the {fareFamily} fare"
+          },
+          {
+            "method": "reviewFareOptions",
+            "stepName": "Review available fare options for flight {flightNumber}"
+          },
+          {
+            "method": "reviewNextDayDepartureFareOptions",
+            "stepName": "Review next-day fare options for flight {flightNumber}"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Select a {fareFamily} fare for each requested flight"
+      }
+    },
+    {
+      "pageName": "Guest Details",
+      "screenshot": "screenshots/04-guest-details.png",
+      "captureOn": "GuestInfoPageMethods.verifyPageLoaded",
+      "pageObject": {
+        "className": "GuestInfoPageLocators",
+        "file": "src/pages/guest-info/guest-infopageLocators.ts"
+      },
+      "methods": {
+        "className": "GuestInfoPageMethods",
+        "file": "src/pages/guest-info/guest-infopagemethods.ts",
+        "steps": [
+          {
+            "method": "verifyPageLoaded",
+            "stepName": "Verify that the Guest Details page is displayed"
+          },
+          {
+            "method": "fillTravelerNames",
+            "stepName": "Enter each traveler's requested title and full name"
+          },
+          {
+            "method": "fillVisibleDateOfBirths",
+            "stepName": "Enter the requested date of birth for each displayed traveler"
+          },
+          {
+            "method": "fillMissingDateOfBirths",
+            "stepName": "Enter the remaining required adult travelers' dates of birth"
+          },
+          {
+            "method": "fillContactDetails",
+            "stepName": "Enter the primary traveler's email and phone contact details"
+          },
+          {
+            "method": "selectOption",
+            "stepName": "Select {option} from the Guest Details dropdown"
+          },
+          {
+            "method": "findDialCodeField",
+            "stepName": "Locate the country calling-code field for the contact phone"
+          },
+          {
+            "method": "continue",
+            "stepName": "Continue from Guest Details to the next booking step"
+          }
+        ]
+      },
+      "flows": {
+        "className": "GuestInfoPageFlows",
+        "file": "src/pages/guest-info/guest-infopageflows.ts",
+        "steps": [
+          {
+            "method": "verifyGuestInformationPage",
+            "stepName": "Verify that the Guest Details page is ready"
+          },
+          {
+            "method": "enterGuestAndContactInformation",
+            "stepName": "Enter guest details and continue to Seat Page"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Enter the required details for every traveler and the primary contact"
+      }
+    },
+    {
+      "pageName": "Seats",
+      "screenshot": "screenshots/05-seats.png",
+      "captureOn": "SeatSelectionPageMethods.verifyPageLoaded",
+      "pageObject": {
+        "className": "SeatSelectionPageLocators",
+        "file": "src/pages/seat-selection/seat-selectionpageLocators.ts"
+      },
+      "methods": {
+        "className": "SeatSelectionPageMethods",
+        "file": "src/pages/seat-selection/seat-selectionpagemethods.ts",
+        "steps": [
+          {
+            "method": "verifyPageLoaded",
+            "stepName": "Verify that the seat-selection page is displayed"
+          },
+          {
+            "method": "selectFlight",
+            "stepName": "Choose flight {route} for seat selection"
+          },
+          {
+            "method": "selectSeat",
+            "stepName": "Select seat {seatNumber}"
+          },
+          {
+            "method": "continueWithoutSeats",
+            "stepName": "Continue without choosing seats"
+          },
+          {
+            "method": "continueWithSelectedSeats",
+            "stepName": "Continue with the selected seats"
+          }
+        ]
+      },
+      "flows": {
+        "className": "SeatSelectionPageFlows",
+        "file": "src/pages/seat-selection/seat-selectionpageflows.ts",
+        "steps": [
+          {
+            "method": "verifySeatSelectionPage",
+            "stepName": "Verify that the seat-selection page is ready"
+          },
+          {
+            "method": "chooseSeat",
+            "stepName": "Select seat {seatNumber} on flight {route}"
+          },
+          {
+            "method": "skipSeatSelection",
+            "stepName": "Continue without choosing seats"
+          },
+          {
+            "method": "continueWithSelectedSeats",
+            "stepName": "Continue with the selected seats"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Choose seats for the requested flights or continue without seats"
+      }
+    },
+    {
+      "pageName": "Bags",
+      "screenshot": "screenshots/06-bags.png",
+      "captureOn": "BaggagePageMethods.verifyPageLoaded",
+      "pageObject": {
+        "className": "BaggagePageLocators",
+        "file": "src/pages/baggage/baggagepageLocators.ts"
+      },
+      "methods": {
+        "className": "BaggagePageMethods",
+        "file": "src/pages/baggage/baggagepagemethods.ts",
+        "steps": [
+          {
+            "method": "verifyPageLoaded",
+            "stepName": "Verify that the baggage-selection page is displayed"
+          },
+          {
+            "method": "selectFlight",
+            "stepName": "Choose flight {route} for baggage selection"
+          },
+          {
+            "method": "selectTraveler",
+            "stepName": "Select traveler {travelerName} for baggage"
+          },
+          {
+            "method": "addExtraBaggage",
+            "stepName": "Add {targetWeightKg} kg of extra baggage for {travelerName}"
+          },
+          {
+            "method": "continue",
+            "stepName": "Continue from baggage selection"
+          }
+        ]
+      },
+      "flows": {
+        "className": "BaggagePageFlows",
+        "file": "src/pages/baggage/baggagepageflows.ts",
+        "steps": [
+          {
+            "method": "verifyBaggagePage",
+            "stepName": "Verify that baggage options are ready for selection"
+          },
+          {
+            "method": "addBaggageForTraveler",
+            "stepName": "Add {weightKg} kg of baggage for {travelerName} on flight {route}"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Select the requested baggage allowance for each traveler and flight"
+      }
+    },
+    {
+      "pageName": "Extras",
+      "screenshot": "screenshots/07-extras.png",
+      "captureOn": "ExtrasPageMethods.verifyPageLoaded",
+      "pageObject": {
+        "className": "ExtrasPageLocators",
+        "file": "src/pages/extras/extraspageLocators.ts"
+      },
+      "methods": {
+        "className": "ExtrasPageMethods",
+        "file": "src/pages/extras/extraspagemethods.ts",
+        "steps": [
+          {
+            "method": "verifyPageLoaded",
+            "stepName": "Verify that the Extras page is displayed"
+          },
+          {
+            "method": "verifyLoungeAccessAvailable",
+            "stepName": "Verify that lounge access is available in Extras"
+          },
+          {
+            "method": "selectLoungeFlight",
+            "stepName": "Select flight {route} for lounge access"
+          },
+          {
+            "method": "selectLoungeGuests",
+            "stepName": "Select {guestNames} for lounge access"
+          },
+          {
+            "method": "selectAllAvailableLoungeGuestsForEveryFlight",
+            "stepName": "Select every eligible guest for lounge access on every flight"
+          },
+          {
+            "method": "continueFromLoungeAccess",
+            "stepName": "Continue after selecting lounge access"
+          },
+          {
+            "method": "addAncillary",
+            "stepName": "Add the {ancillaryName} extra to the booking"
+          },
+          {
+            "method": "addAllAvailableAncillaries",
+            "stepName": "Add every available extra to the booking"
+          },
+          {
+            "method": "checkout",
+            "stepName": "Continue from Extras to payment"
+          },
+          {
+            "method": "verifyFirstClassLoungeIncluded",
+            "stepName": "Verify the First class lounge is shown as 1 x Added and Included"
+          },
+          {
+            "method": "verifyLoungeDiscountPercentageDisplayed",
+            "stepName": "Verify the Lounge Access tile displays a discount percentage"
+          },
+          {
+            "method": "verifyLoungeTileNotShown",
+            "stepName": "Verify the Lounge Access tile is not shown on the Extras page"
+          },
+          {
+            "method": "verifyLoungeAccessDuration",
+            "stepName": "Verify the lounge page shows {duration} of lounge access"
+          },
+          {
+            "method": "verifyLoungePurchasedInBookingSummary",
+            "stepName": "Verify the Booking Summary lists the purchased lounge with a purchased status"
+          }
+        ]
+      },
+      "flows": {
+        "className": "ExtrasPageFlows",
+        "file": "src/pages/extras/extraspageflows.ts",
+        "steps": [
+          {
+            "method": "verifyExtrasPage",
+            "stepName": "Verify that the Extras page is ready"
+          },
+          {
+            "method": "addAvailableAncillary",
+            "stepName": "Add the {ancillaryName} extra to the booking"
+          },
+          {
+            "method": "addEveryAvailableAncillary",
+            "stepName": "Add every available extra option to the booking"
+          },
+          {
+            "method": "addLoungeAccess",
+            "stepName": "Add lounge access for {guestNames} on flight {route}"
+          },
+          {
+            "method": "addLoungeAccessForAvailableSectors",
+            "stepName": "Add lounge access for eligible guests on every available flight sector"
+          },
+          {
+            "method": "continueToPayment",
+            "stepName": "Continue from selected extras to payment"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Review and select the requested extras and lounge options"
+      }
+    },
+    {
+      "pageName": "Payment",
+      "screenshot": "screenshots/09-payment.png",
+      "captureOn": "PaymentPageMethods.verifyPageLoaded",
+      "pageObject": {
+        "className": "PaymentPageLocators",
+        "file": "src/pages/payment/paymentpageLocators.ts"
+      },
+      "methods": {
+        "className": "PaymentPageMethods",
+        "file": "src/pages/payment/paymentpagemethods.ts",
+        "steps": [
+          {
+            "method": "verifyPageLoaded",
+            "stepName": "Verify that the payment page is displayed"
+          },
+          {
+            "method": "fillCardDetails",
+            "stepName": "Enter the required payment card details"
+          },
+          {
+            "method": "acceptTerms",
+            "stepName": "Accept the payment terms"
+          },
+          {
+            "method": "isPayNowEnabled",
+            "stepName": "Check whether Pay Now is enabled without submitting payment"
+          },
+          {
+            "method": "verifyPurchaseSuccessMessage",
+            "stepName": "Verify the purchase success message is displayed"
+          }
+        ]
+      },
+      "flows": {
+        "className": "PaymentPageFlows",
+        "file": "src/pages/payment/paymentpageflows.ts",
+        "steps": [
+          {
+            "method": "enterCardDetails",
+            "stepName": "Enter the required payment card details"
+          },
+          {
+            "method": "acceptPaymentTerms",
+            "stepName": "Accept the payment terms"
+          },
+          {
+            "method": "canSubmitPayment",
+            "stepName": "Check whether payment can be submitted without submitting it"
+          }
+        ]
+      },
+      "journeyFlow": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Verify the payment page without submitting payment"
+      },
+      "paymentSubmission": false
+    },
+    {
+      "pageName": "Manage Booking",
+      "screenshot": "screenshots/10-manage-booking.png",
+      "captureOn": "HomepageMethods.navigateToManageBooking",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "navigateToManageBooking",
+            "stepName": "Open Manage Booking to find an existing reservation"
+          },
+          {
+            "method": "verifyNavigationPage",
+            "stepName": "Verify that the Manage Booking page is displayed"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": []
+      }
+    },
+    {
+      "pageName": "Check-In",
+      "screenshot": "screenshots/11-check-in.png",
+      "captureOn": "HomepageMethods.navigateToCheckIn",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "navigateToCheckIn",
+            "stepName": "Open Check-In to manage an existing trip"
+          },
+          {
+            "method": "verifyNavigationPage",
+            "stepName": "Verify that the Check-In page is displayed"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": []
+      }
+    },
+    {
+      "pageName": "Flight Status",
+      "screenshot": "screenshots/12-flight-status.png",
+      "captureOn": "HomepageMethods.navigateToFlightStatus",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "navigateToFlightStatus",
+            "stepName": "Open Flight Status to look up a flight"
+          },
+          {
+            "method": "verifyNavigationPage",
+            "stepName": "Verify that the Flight Status page is displayed"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": []
+      }
+    },
+    {
+      "pageName": "Multi-city",
+      "screenshot": "screenshots/13-multi-city.png",
+      "captureOn": "HomepageFlows.searchForFlights",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "selectMultiCitySegments",
+            "stepName": "Select {originAirport} to {destinationAirport} on {departureDate} for each flight segment"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": [
+          {
+            "method": "searchForFlights",
+            "stepName": "Search for flights across the requested multi-city segments"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Search for the requested multi-city flight itinerary"
+      }
+    },
+    {
+      "pageName": "Passenger Selector",
+      "screenshot": "screenshots/14-passenger-selector.png",
+      "captureOn": "HomepageFlows.searchForFlights",
+      "pageObject": {
+        "className": "HomepageLocators",
+        "file": "src/pages/home/homepageLocators.ts"
+      },
+      "methods": {
+        "className": "HomepageMethods",
+        "file": "src/pages/home/homepagemethods.ts",
+        "steps": [
+          {
+            "method": "openPassengerAndCabinPanel",
+            "stepName": "Open passenger-count and cabin options"
+          },
+          {
+            "method": "setPassengerCounts",
+            "stepName": "Set {adultCount} adults, {childCount} children, {infantCount} infants, {infantWithSeatCount} infants with seats, and {youngAdultCount} young adults"
+          },
+          {
+            "method": "selectCabin",
+            "stepName": "Select and confirm {cabinClass} as the cabin class"
+          },
+          {
+            "method": "assertGuestCabinSummary",
+            "stepName": "Verify the summary shows {totalPassengers} guests in {cabinClass} cabin"
+          },
+          {
+            "method": "applyPassengerAndCabinSelection",
+            "stepName": "Apply the selected passenger counts and cabin class"
+          }
+        ]
+      },
+      "flows": {
+        "className": "HomepageFlows",
+        "file": "src/pages/home/homepageflows.ts",
+        "steps": [
+          {
+            "method": "searchForFlights",
+            "stepName": "Search using the selected trip details and passenger preferences"
+          }
+        ]
+      },
+      "bookingJourneyStep": {
+        "className": "BookingJourneyFlows",
+        "file": "src/pages/booking/bookingjourneyflows.ts",
+        "method": "completeBookingToPayment",
+        "stepName": "Search with the selected passenger counts and cabin class"
+      }
+    }
+  ],
+  "screenshotPolicy": {
+    "directory": "screenshots/",
+    "uniqueFileNames": true,
+    "behavior": "The capture helper writes one deterministic file per catalog page, replacing that same page's prior representative image on later runs.",
+    "generatedWhen": "Run the corresponding UI flow; screenshots are not fabricated or committed as empty placeholder images."
+  }
+}
